@@ -23,7 +23,7 @@ Some cases we need add virtual memory to support two or more projects running in
 For do that follow the next steps:
 - Create a swapfile typing:
 
-    $ sudo fallocate -l 1G /swapfile
+`$ sudo fallocate -l 1G /swapfile`
 
     You can modify the size of swap, in this case is used 1G
 
