@@ -1,0 +1,1 @@
+This page explain how make deployment of Fuhsen and Silk in the same server using Digital Ocean
