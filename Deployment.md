@@ -23,84 +23,84 @@ Some cases we need add virtual memory to support two or more projects running in
 For do that follow the next steps:
 - Create a swapfile typing:
 
-$ sudo fallocate -l 1G /swapfile
+    $ sudo fallocate -l 1G /swapfile
 
     You can modify the size of swap, in this case is used 1G
 
 - Verify correct amount of space typing:
 
-$ ls -lh /swapfile
+    $ ls -lh /swapfile
 
 - This file most be available only for root user, so we change permissions typing;
 
-$ sudo chmod 600 /swapfile
+    $ sudo chmod 600 /swapfile
 
 - Verify if permissions was changed:
 
-$ ls -lh /swapfile
+    $ ls -lh /swapfile
 
 - We can now mark the file as swap space by typing:
 
-$ sudo mkswap /swapfile
+    $ sudo mkswap /swapfile
 
 - Now should enable the swap file to the operating system can use it typing:
 
-$ sudo swapon /swapfile
+    $ sudo swapon /swapfile
 
 - For now our changes are valid in the current session, to make permanent this changes we need execute this command:
 
-$ sudo cp /etc/fstab /etc/fstab.bak
+    $ sudo cp /etc/fstab /etc/fstab.bak
 
 ## <a name="feature"></a> Deploy Silk
 
 Follow the next steps:
 - Create folder for Silk project typing:
 
-$ sudo mkdir -p ../../var/silk
+    $ sudo mkdir -p ../../var/silk
 
 - Clone repository within these folder typing:
 
-$ git clone https://github.com/RDF-Molecules/rdf-molecules-mappings.git
+    $ git clone https://github.com/RDF-Molecules/rdf-molecules-mappings.git
 
 - Run Silk workbeach
 
-$ sbt -Dworkspace.provider.file.dir=<data-integration-workspace path>/Workspace -Dhttp.port=9005 -Dparser.text.maxLength=1024K "project workbench" run
+    $ sbt -Dworkspace.provider.file.dir=<data-integration-workspace path>/Workspace -Dhttp.port=9005 -Dparser.text.maxLength=1024K "project workbench" run
 
 - Package Silk 
 
-$ sbt "project workbench" universal:package-zip-tarball
+    $ sbt "project workbench" universal:package-zip-tarball
 
 - Create Docker image
 
-$ docker build -t lidakra/silk:latest .
+    $ docker build -t lidakra/silk:latest .
 
 - Run Docker the container
 
-$ docker run -i -t -p 9005:9005 --name silk-data-integration lidakra/silk:latest /bin/bash
+    $ docker run -i -t -p 9005:9005 --name silk-data-integration lidakra/silk:latest /bin/bash
 
 ## <a name="submit"></a> Deploy MINTE
 
 Follow the next steps:
 - Create folder for MINTE project typing:
 
-$ sudo mkdir -p ../../var/minte
+    $ sudo mkdir -p ../../var/minte
 
 - Clone repository within these folder typing:
 
-$ git clone https://github.com/RDF-Molecules/MINTE
+    $ git clone https://github.com/RDF-Molecules/MINTE
 
 - Compile project
 
-$ sbt compile
+    $ sbt compile
 
 - Package Silk 
 
-$ sbt package universal:packageZipTarball
+    $ sbt package universal:packageZipTarball
 
 - Create Docker image
 
-$ docker build -t lidakra/fuhsen:v1.5.4 .
+    $ docker build -t lidakra/fuhsen:v1.5.4 .
 
 - Run Docker the container
 
-$ docker run --net=fuhsen-net -d -p 9000:9000 --name fuhsen lidakra/fuhsen:v1.5.4
+    $ docker run --net=fuhsen-net -d -p 9000:9000 --name fuhsen lidakra/fuhsen:v1.5.4
