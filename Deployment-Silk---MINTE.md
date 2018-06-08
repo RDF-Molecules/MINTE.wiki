@@ -1,5 +1,3 @@
-# Deployment Silk - MINTE
-
 Here will explain how deploy our project on DigitalOcean installing the necessary resources and your respective configutations. 
 
  - [Create DigitalOcean droplet](#coc)
