@@ -1,4 +1,4 @@
-Here will explain how deploy our project on DigitalOcean installing the necessary resources and your respective configutations. 
+Here will explain how deploy our project on DigitalOcean installing the necessary resources and your respective configurations. 
 
  - [Create DigitalOcean droplet](#coc)
  - [Create and configure SWAP](#question)
