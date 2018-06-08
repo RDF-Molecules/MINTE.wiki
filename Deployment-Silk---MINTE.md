@@ -1,11 +1,11 @@
 Here will explain how deploy our project on DigitalOcean installing the necessary resources and your respective configurations. 
 
- - [Create DigitalOcean droplet](#coc)
- - [Create and configure SWAP](#question)
- - [Deploy Silk](#feature)
- - [Deploy MINTE](#submit)
+ - [Create DigitalOcean droplet](#do)
+ - [Create and configure SWAP](#swap)
+ - [Deploy Silk](#silk)
+ - [Deploy MINTE](#minte)
 
-## <a name="coc"></a> Create DigitalOcean droplet
+## <a name="do"></a> Create DigitalOcean droplet
 this is a scalable compute service in the cloud and easy to use and configure. Please if you need more about DigitalOcean read [Docs](https://www.digitalocean.com/community/tags/product-documentation/tutorials).
 
 - To create a droplet on DigitalOcean firstable should have an account, after that you most be follow this [steps](https://www.digitalocean.com/community/tags/product-documentation/tutorials).
@@ -14,7 +14,7 @@ To it works for our projects, when you are creating the droplet should choose do
 
 - Install sbt following this [steps](https://www.scala-sbt.org/1.0/docs/Installing-sbt-on-Linux.html).
 
-## <a name="question"></a> Create and configure SWAP
+## <a name="swap"></a> Create and configure SWAP
 
 Some cases we need add virtual memory to support two or more projects running in the same server when we want test our application in produccion like a staging and don't need a big server, so we can deploy doing this gadget.
 
@@ -49,7 +49,7 @@ For do that follow the next steps:
 
     `$ sudo cp /etc/fstab /etc/fstab.bak`
 
-## <a name="feature"></a> Deploy Silk
+## <a name="silk"></a> Deploy Silk
 
 Follow the next steps:
 - Create folder for Silk project typing:
@@ -76,7 +76,7 @@ Follow the next steps:
 
     `$ docker run -i -t -p 9005:9005 --name silk-data-integration lidakra/silk:latest /bin/bash`
 
-## <a name="submit"></a> Deploy MINTE
+## <a name="minte"></a> Deploy MINTE
 
 Follow the next steps:
 - Create folder for MINTE project typing:
