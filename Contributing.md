@@ -1,6 +1,4 @@
-# Contributing to Angular DevKit
-
-We would love for you to contribute to DevKit and help make it even better
+We would love for you to contribute to MINTE and help make it even better
 than it is today! As a contributor, here are the guidelines we would like you
 to follow:
 
@@ -14,7 +12,7 @@ to follow:
  - [Signing the CLA](#cla)
 
 ## <a name="coc"></a> Code of Conduct
-Help us keep Angular open and inclusive. Please read and follow our [Code of Conduct][coc].
+Help us keep MINTE open and inclusive. Please read and follow our [Code of Conduct][coc].
 
 ## <a name="question"></a> Got a Question or Problem?
 
