@@ -189,24 +189,6 @@ Must be one of the following:
 * **style**: Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc)
 * **test**: Adding missing tests or correcting existing tests
 
-### Scope
-The scope should be the name of the npm package affected as perceived by the person reading changelog generated from the commit messages.
-
-The following is the list of supported scopes:
-
-* **@angular-devkit/core**
-* **@angular-devkit/build-optimizer**
-* **@angular-devkit/schematics**
-* **@angular-devkit/schematics-cli**
-* **@schematics/angular**
-* **@schematics/schematics**
-
-There are currently a few exceptions to the "use package name" rule:
-
-* **packaging**: used for changes that change the npm package layout in all of our packages, e.g. public path changes, package.json changes done to all packages, d.ts file/format changes, changes to bundles, etc.
-* **changelog**: used for updating the release notes in CHANGELOG.md
-* none/empty string: useful for `style`, `test` and `refactor` changes that are done across all packages (e.g. `style: add missing semicolons`)
-
 ### Subject
 The subject contains succinct description of the change:
 
