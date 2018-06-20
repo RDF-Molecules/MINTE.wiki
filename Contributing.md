@@ -178,7 +178,7 @@ changes to be accepted, the CLA must be signed. It's a quick process, we promise
 * For individuals we have a [simple click-through form][individual-cla].
 
 
-[coc]: https://github.com/angular/code-of-conduct/blob/master/CODE_OF_CONDUCT.md
+[coc]: https://github.com/RDF-Molecules/MINTE/wiki/Code-of-conduct
 [commit-message-format]: https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/edit#
 [dev-doc]: https://github.com/angular/angular-cli#development-hints-for-working-on-angular-cli
 [GitHub]: https://github.com/RDF-Molecules/MINTE
