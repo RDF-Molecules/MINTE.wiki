@@ -55,7 +55,7 @@ You can file new issues by filling out our [new issue form](https://github.com/a
 ### <a name="submit-pr"></a> Submitting a Pull Request (PR)
 Before you submit your Pull Request (PR) consider the following guidelines:
 
-* Search [GitHub](https://github.com/angular/angular-cli/pulls) for an open or closed PR
+* Search [GitHub](https://github.com/RDF-Molecules/MINTE/pulls) for an open or closed PR
   that relates to your submission. You don't want to duplicate effort.
 * Please sign our [Contributor License Agreement (CLA)](#cla) before sending PRs.
   We cannot accept code without this.
@@ -65,10 +65,7 @@ Before you submit your Pull Request (PR) consider the following guidelines:
      git checkout -b my-fix-branch master
      ```
 
-* Create your patch, **including appropriate test cases**.
 * Follow our [Coding Rules](#rules).
-* Run the full Angular CLI and DevKit test suite, as described in the [developer documentation][dev-doc],
-  and ensure that all tests pass (coming soon).
 * Commit your changes using a descriptive commit message that follows our
   [commit message conventions](#commit). Adherence to these conventions
   is necessary because release notes are automatically generated from these messages.
@@ -84,18 +81,17 @@ Before you submit your Pull Request (PR) consider the following guidelines:
     git push origin my-fix-branch
     ```
 
-* In GitHub, send a pull request to `devkit:master`.
+* In GitHub, send a pull request to `develop`.
 * If we suggest changes then:
   * Make the required updates.
-  * Re-run the Angular DevKit test suites to ensure tests are still passing.
   * Rebase your branch and force push to your GitHub repository (this will update your Pull Request):
 
     ```shell
-    git rebase master -i
+    git rebase develop -i
     git push -f
     ```
 
-That's it! Thank you for your contribution!
+That's all!
 
 #### After your pull request is merged
 
