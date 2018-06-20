@@ -127,8 +127,7 @@ To ensure consistency throughout the source code, keep these rules in mind as yo
 
 * All features or bug fixes **must be tested** by one or more specs (unit-tests or e2e-tests).
 * All public API methods **must be documented**. (Details TBC).
-* We follow [Google's JavaScript Style Guide][js-style-guide], but wrap all code at
-  **100 characters**.
+* We follow [Scala Style Guide][scala-style-guide].
 
 ## <a name="commit"></a> Commit Message Guidelines
 
@@ -205,4 +204,4 @@ changes to be accepted, the CLA must be signed. It's a quick process, we promise
 [GitHub]: https://github.com/RDF-Molecules/MINTE
 [gitter]: https://gitter.im/angular/angular-cli
 [individual-cla]: http://code.google.com/legal/individual-cla-v1.0.html
-[js-style-guide]: https://google.github.io/styleguide/jsguide.html
+[scala-style-guide]: https://docs.scala-lang.org/style/
